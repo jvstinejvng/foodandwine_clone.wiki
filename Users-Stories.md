@@ -2,11 +2,11 @@
 * ### Sign-up
    * New users can create an account with their email through the site's join-now form.
    * New users on the homepage/landing page:
-     * Can click on the `Log-in` link found on the navigation bar:
-       * Users will be redirected to `/login`, the login and join-now form page.
-   * New users on `/login` can click the join now tab to access the join now form:
-     * Users must enter their unique email and a password to successfully create an account.
-     * Upon successful competition of the join-now form, users will be automatically logged-in and redirected to `/homepage`, the main homepage.
+     * Can click on the log in link found on the navigation bar:
+       * Users will be redirected to the login and join-now form page.
+   * New users on log in can click the join now tab to access the join now form:
+     * Users must enter their unique email and password to successfully create an account.
+     * Upon successful competition of the join-now form, users will be automatically logged-in and redirected to the homepage, the main homepage.
        * The new user will have access to all of the website's functionalities. 
      * Users will be informed of the validation errors when invalid data is entered on the join-now form. 
        * Users can edit the form input with valid data until clear of all validation errors.
@@ -14,7 +14,7 @@
 * ### Log in
   * Registered users can log into their accounts through the site's login form. 
    * Registered users on the homepage/landing page: 
-     * Can click on `Login` link found on the navigation bar and will be redirected to `/login`, the login and join-now form page.
+     * Can click on login link found on the navigation bar and will be redirected to the login, the login, or join-now form page.
    * Registered users on the login form page:
      * Upon successfully completing the login form, users will be granted complete access to all the website's functionalities. 
      * Users will be informed of the validation errors when invalid data is entered on the login form.
@@ -22,10 +22,10 @@
 
 ## Demo Users
  * Users may access all of the website's functionalities by using the `demo user` button.
-  * Users on the homepage/landing page:
+  * Users on the homepage landing page:
     * Can click on the `Log-in` link found on the navigation bar:
-      * Users will be redirected to `/login`, the login and join-now form page. 
-      * Users can click the `demo user` button to be automatically logged in and redirected to the `/homepage`:
+      * Users will be redirected to log in, the login and join-now form page. 
+      * Users can click the `demo user` button to be automatically logged in and redirected to the homepage:
         * Users will have complete access to all the website's functionalities.
    * The `demo user` button can be found on both the sign-up and log-in forms. 
 
@@ -33,21 +33,21 @@
 * ### View recipes
  * Registered, unregistered, and demo users can view all of the website's recipes.
   * Recipes on homepage:
-    * All users can click any `recipe card` links on the homepage and will be redirected to that specific recipe card's detail page, `/all-recipes/:id`.
-    * All users can use the navigation bar's `recipes` link to be redirected to `/all-recipes, an all recipes page. 
-    * Logged-in and demo users can click the `my recipes` link on the navigation bar to be redirected to `/my-recipes`:
+    * All users can click any `recipe card` links on the homepage and will be redirected to that specific recipe card's detail page.
+    * All users can use the navigation bar's `recipes` link to be redirected to all-recipes, an all recipes page. 
+    * Logged-in and demo users can click the `my recipes` link on the navigation bar to be redirected to my recipes:
       * User can view all their created recipes. 
       * The `my recipes` link is only visible to logged-in and demo users.
  
 * ### Add new recipes
   * Logged-in and demo users can create and add as many recipes as they desire to the website.
-  * On the homepage, logged-in and demo users can click the `my recipes` link to be redirected to the `/my-recipes` page, where users can 
+  * On the homepage, logged-in and demo users can click the `my recipes` link to be redirected to the my-recipes page, where users can 
 find and click the `add recipe` link: 
    * On the `add recipe` link: 
      * Users can enter their recipe's name, description, image, and other contiguous required data (serving size, total time). 
      * Validation errors will arise when a user enters invalid data on the add recipe form.
        * Users can edit their input data until validation errors no longer arise.  
-   * A successful submission will redirect the user to `/all-recipes/:id` - the new recipe's page:
+   * A successful submission will redirect the user to the new recipe's page:
        * On the new recipe page, the user can fill out the ingredients and directions forms for their recipe. 
     
 * ### Edit your recipes
@@ -67,7 +67,7 @@ find and click the `add recipe` link:
 
 * ### Add recipe reviews
  * Logged-in and demo users can add reviews to recipes.
-  * On every `/all-recipes/:id` -recipe card page:
+  * On every recipe card page:
    * A review section is found at the bottom of the recipe card page.
    * When a user adds a review: 
      * Users are required to rate the recipe from 1 - 5 stars.
